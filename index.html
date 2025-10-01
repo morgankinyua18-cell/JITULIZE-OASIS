@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JITULIZE OASIS</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(135deg, #2e7d32, #66bb6a);
+      color: #fff;
+    }
+
+    header {
+      padding: 20px;
+    }
+    header img {
+      max-width: 150px;
+      height: auto;
+      display: block;
+      margin: 0 auto 10px;
+      border-radius: 10px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3.5em;
+      font-family: 'Cinzel Decorative', serif;
+      color: #fff;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    }
+
+    /* Highlights Section */
+    .highlights {
+      background: rgba(0,0,0,0.5);
+      padding: 25px;
+      margin: 30px auto;
+      max-width: 900px;
+      border-radius: 15px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.6);
+    }
+    .highlights h2 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2.8em;
+      color: yellow;
+      margin-bottom: 15px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.9);
+    }
+    .highlights ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .highlights ul li {
+      font-size: 1.4em;
+      color: yellow;
+      margin: 10px 0;
+      font-weight: bold;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+    .highlights ul li span {
+      font-size: 1.6em;
+    }
+
+    /* Gallery Grid */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 15px;
+    }
+    .gallery-grid img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.6);
+      transition: transform 0.4s ease;
+      background: #fff;
+    }
+    .gallery-grid img:hover {
+      transform: scale(1.08) rotate(-2deg);
+    }
+
+    /* Shapes */
+    .circle { border-radius: 50%; }
+    .rectangle { border-radius: 12px; }
+    .star {
+      clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 
+                         68% 57%, 79% 91%, 50% 70%, 
+                         21% 91%, 32% 57%, 2% 35%, 
+                         39% 35%);
+    }
+
+    /* Floating Social Icons */
+    .social-icons {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 1000;
+    }
+    .social-icons a {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      color: white;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease;
+    }
+    .social-icons a:hover {
+      transform: scale(1.1);
+    }
+    .whatsapp { background: #25D366; }
+    .facebook { background: #1877F2; }
+    .instagram { 
+      background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+    }
+
+    /* Footer */
+    .footer {
+      position: relative;
+      background: #1b1b1b;
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+      font-size: 1em;
+      font-weight: bold;
+      overflow: hidden;
+    }
+    .footer::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: 
+        url('https://i.ibb.co/tMD5Dkhn/IMG-20250930-WA0018.jpg'),
+        url('https://i.ibb.co/1JZzhy6V/IMG-20250930-WA0023.jpg'),
+        url('https://i.ibb.co/gLkF7y5L/IMG-20250930-WA0024.jpg');
+      background-repeat: repeat;
+      background-size: 60px 60px;
+      opacity: 0.08;
+      z-index: 0;
+    }
+    .footer p {
+      position: relative;
+      z-index: 1;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="https://imgbb.com/">
+      <img src="https://i.ibb.co/cMKPtnk/IMG-20250930-WA0032.jpg" alt="JITULIZE OASIS Logo">
+    </a>
+    <h1>JITULIZE OASIS</h1>
+  </header>
+
+  <!-- Highlights -->
+  <section class="highlights">
+    <h2>What We Offer</h2>
+    <ul>
+      <li><span>🍖</span> Mbuzi Fry</li>
+      <li><span>🥩</span> Nyama Choma</li>
+      <li><span>🥤</span> All Types of Beverages</li>
+      <li><span>🏊‍♂️</span> Olympics Swimming Pool</li>
+      <li><span>🌳</span> Cosy Natural Surroundings</li>
+      <li><span>🍚</span> Pilau</li>
+      <li><span>🌭</span> Roast Sausages</li>
+      <li><span>🍟</span> Fries</li>
+      <li><span>🥗</span> Salads</li>
+      <li><span>🏢</span> Spacious Conference Hall</li>
+      <li><span>🏨</span> Best Accommodation at Affordable Prices</li>
+    </ul>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery-grid">
+    <img src="https://i.ibb.co/wFb21XPd/IMG-20250930-WA0001.jpg" class="rectangle" alt="Pic 1">
+    <img src="https://i.ibb.co/wr3VwvMQ/IMG-20250930-WA0007.jpg" class="circle" alt="Pic 2">
+    <img src="https://i.ibb.co/hFLjFRFv/IMG-20250930-WA0002.jpg" class="star" alt="Pic 3">
+    <img src="https://i.ibb.co/c7dHyTD/IMG-20250930-WA0003.jpg" class="rectangle" alt="Pic 4">
+    <img src="https://i.ibb.co/mV3YsHRV/IMG-20250930-WA0004.jpg" class="circle" alt="Pic 5">
+    <img src="https://i.ibb.co/gZrzs8sM/IMG-20250930-WA0006.jpg" class="star" alt="Pic 6">
+    <img src="https://i.ibb.co/dsq9tfSN/IMG-20250930-WA0008.jpg" class="rectangle" alt="Showcase 1">
+    <img src="https://i.ibb.co/ycqwfKzf/IMG-20250930-WA0009.jpg" class="circle" alt="Showcase 2">
+    <img src="https://i.ibb.co/Tx7t0WSb/IMG-20250930-WA0010.jpg" class="star" alt="Showcase 3">
+    <img src="https://i.ibb.co/JjMvKtTd/IMG-20250930-WA0011.jpg" class="rectangle" alt="Showcase 4">
+    <img src="https://i.ibb.co/Dx5DGDP/IMG-20250930-WA0012.jpg" class="circle" alt="Showcase 5">
+    <img src="https://i.ibb.co/FkHKX5Wf/IMG-20250930-WA0014.jpg" class="star" alt="Showcase 6">
+    <img src="https://i.ibb.co/DD17TGPS/IMG-20250930-WA0025.jpg" class="circle" alt="Shape 1">
+    <img src="https://i.ibb.co/VcCGXth1/IMG-20250930-WA0026.jpg" class="star" alt="Shape 2">
+    <img src="https://i.ibb.co/Cpb7KJwd/IMG-20250930-WA0027.jpg" class="rectangle" alt="Shape 3">
+    <img src="https://i.ibb.co/cKq8NtGh/IMG-20250930-WA0028.jpg" class="circle" alt="Shape 4">
+    <img src="https://i.ibb.co/Z6pSGWLB/IMG-20250930-WA0029.jpg" class="star" alt="Shape 5">
+    <img src="https://i.ibb.co/6JLGQvyP/IMG-20250930-WA0030.jpg" class="rectangle" alt="Shape 6">
+    <img src="https://i.ibb.co/KxG1Cpyh/IMG-20250930-WA0031.jpg" class="circle" alt="Shape 7">
+    <img src="https://i.ibb.co/cMKPtnk/IMG-20250930-WA0032.jpg" class="star" alt="Shape 8">
+  </section>
+
+  <!-- Floating Social Icons -->
+  <div class="social-icons">
+    <a href="https://wa.me/254700439047" target="_blank" class="whatsapp" title="Chat on WhatsApp">💬</a>
+    <a href="https://www.facebook.com/jitulizeoasis" target="_blank" class="facebook" title="Visit our Facebook">f</a>
+    <a href="https://www.instagram.com/jitulizeoasis?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="instagram" title="Visit our Instagram">📸</a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 JITULIZE OASIS. All Rights Reserved | Powered by <strong>Morgan Softwares</strong></p>
+  </footer>
+</body>
+</html>
+
